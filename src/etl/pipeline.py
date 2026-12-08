@@ -30,8 +30,8 @@ def run(input_path: str, output_path: str, fail_on_reject: bool = False) -> dict
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Tiny ETL pipeline for the CI/CD demo.")
-    parser.add_argument("--input", required=True)
-    parser.add_argument("--output", required=True)
+    # parser.add_argument("--input", required=True)
+    # parser.add_argument("--output", required=True)
     parser.add_argument(
         "--fail-on-reject",
         action="store_true",
